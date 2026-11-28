@@ -244,3 +244,4 @@
 /Users/sererree/Projects/Semestrovka_DD_completed/Semestrovka_DD/MiniHttpServer.Framework.UnitTests/obj/Debug/net10.0/MiniHttpServer.Framework.UnitTests.pdb
 /Users/sererree/Projects/Semestrovka_DD_completed/Semestrovka_DD/MiniHttpServer.Framework.UnitTests/obj/Debug/net10.0/MiniHttpServer.Framework.UnitTests.genruntimeconfig.cache
 /Users/sererree/Projects/Semestrovka_DD_completed/Semestrovka_DD/MiniHttpServer.Framework.UnitTests/obj/Debug/net10.0/ref/MiniHttpServer.Framework.UnitTests.dll
+/Users/sererree/Projects/Semestrovka_DD_completed/Semestrovka_DD/MiniHttpServer.Framework.UnitTests/obj/Debug/net10.0/MiniHttpServer.Framework.UnitTests.sourcelink.json

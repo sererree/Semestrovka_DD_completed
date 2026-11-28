@@ -119,7 +119,59 @@ public sealed class SiteController : BaseController
     [Get("admin/hero")]
     public IHttpResult HeroForm(int? id){if(Current?.Role!="admin")return new RedirectResult("/login");var h=id.HasValue?App.Repository.GetHero(id.Value):null;if(id.HasValue&&h==null)return new RedirectResult("/admin");return Page(id.HasValue?"Изменить персонажа":"Новый персонаж",$"<form class='form' method='post' action='/admin/hero-save'><input type='hidden' name='id' value='{h?.Id.ToString()??""}'><label>Имя<input name='name' required maxlength='100' value='{E(h?.Name)}'></label><label>Класс<input name='dogClass' required maxlength='50' value='{E(h?.DogClass)}'></label><label>Описание способности<textarea name='description' required>{E(h?.AbilityDescription)}</textarea></label><div class='form-grid'><label>Стоимость в лапках<input type='number' name='paws' min='0' value='{h?.AbilityCostPaws??0}'></label><label>Мечи<input type='number' name='swords' min='0' value='{h?.BaseSwords??0}'></label><label>Луки<input type='number' name='bows' min='0' value='{h?.BaseBows??0}'></label><label>Огненные шары<input type='number' name='fireballs' min='0' value='{h?.BaseFireballs??0}'></label><label>Щиты<input type='number' name='shields' min='0' value='{h?.BaseShields??0}'></label></div><button class='btn'>Сохранить</button><a href='/admin'>Отмена</a></form>");}
     [Post("admin/hero-save")]
-    public IHttpResult SaveHero(int? id,string? name,string? dogClass,string? description,int? paws,int? swords,int? bows,int? fireballs,int? shields){if(Current?.Role!="admin")return new RedirectResult("/login");name=(name??"").Trim();dogClass=(dogClass??"").Trim();if(name.Length<2||name.Length>100||dogClass.Length<2||description==null||description.Trim().Length<5||new[]{paws,swords,bows,fireballs,shields}.Any(x=>x.HasValue&&(x.Value<0||x.Value>99)))return Page("Ошибка","<p class='error'>Проверьте поля. Числовые значения должны быть от 0 до 99.</p><a href='/admin'>Вернуться в админку</a>");try{App.Repository.SaveHero(id,name,dogClass,description.Trim(),paws??0,swords??0,bows??0,fireballs??0,shields??0);}catch(Exception){return Page("Ошибка","<p class='error'>Не удалось сохранить запись. Возможно, персонаж с таким именем уже существует.</p><a href='/admin'>Вернуться в админку</a>");}return new RedirectResult("/admin");}
+public IHttpResult SaveHero(
+    int? id,
+    string? name,
+    string? dogClass,
+    string? description,
+    int? paws,
+    int? swords,
+    int? bows,
+    int? fireballs,
+    int? shields)
+{
+    if (Current?.Role != "admin")
+        return new RedirectResult("/login");
+
+    name = (name ?? "").Trim();
+    dogClass = (dogClass ?? "").Trim();
+
+    if (name.Length < 2 || name.Length > 100)
+        return Page("Ошибка", "<p class='error'>Имя должно содержать от 2 до 100 символов.</p><a href='/admin/hero'>Назад</a>");
+
+    if (dogClass.Length < 2)
+        return Page("Ошибка", "<p class='error'>Укажите класс персонажа (минимум 2 символа).</p><a href='/admin/hero'>Назад</a>");
+
+    if (string.IsNullOrWhiteSpace(description) || description.Trim().Length < 5)
+        return Page("Ошибка", "<p class='error'>Описание должно содержать минимум 5 символов.</p><a href='/admin/hero'>Назад</a>");
+
+    var numbers = new[] { paws, swords, bows, fireballs, shields };
+
+    if (numbers.Any(x => x.HasValue && (x.Value < 0 || x.Value > 99)))
+        return Page("Ошибка", "<p class='error'>Числовые значения должны быть от 0 до 99.</p><a href='/admin/hero'>Назад</a>");
+
+    try
+    {
+        App.Repository.SaveHero(
+            id,
+            name,
+            dogClass,
+            description.Trim(),
+            paws ?? 0,
+            swords ?? 0,
+            bows ?? 0,
+            fireballs ?? 0,
+            shields ?? 0
+        );
+    }
+    catch (Exception)
+    {
+        return Page("Ошибка", "<p class='error'>Не удалось сохранить персонажа. Возможно, такое имя уже существует.</p><a href='/admin/hero'>Назад</a>");
+    }
+
+    return new RedirectResult("/admin");
+}
+    
     [Post("admin/delete")]
     public IHttpResult DeleteHero(int id){if(Current?.Role!="admin")return new RedirectResult("/login");App.Repository.DeleteHero(id);return new RedirectResult("/admin");}
 

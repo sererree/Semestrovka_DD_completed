@@ -27,3 +27,4 @@
 /Users/sererree/Projects/Semestrovka_DD_completed/Semestrovka_DD/obj/Debug/net10.0/ref/Semestrovka_DD.dll
 /Users/sererree/Projects/Semestrovka_DD_completed/Semestrovka_DD/bin/Debug/net10.0/Templates/hero-cards.html
 /Users/sererree/Projects/Semestrovka_DD_completed/Semestrovka_DD/bin/Debug/net10.0/Templates/layout.html
+/Users/sererree/Projects/Semestrovka_DD_completed/Semestrovka_DD/obj/Debug/net10.0/Semestrovka_DD.sourcelink.json

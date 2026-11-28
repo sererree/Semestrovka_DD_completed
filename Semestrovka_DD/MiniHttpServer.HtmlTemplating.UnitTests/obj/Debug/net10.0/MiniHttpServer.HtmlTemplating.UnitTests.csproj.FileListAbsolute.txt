@@ -269,3 +269,4 @@
 /Users/sererree/Projects/Semestrovka_DD_completed/Semestrovka_DD/MiniHttpServer.HtmlTemplating.UnitTests/obj/Debug/net10.0/MiniHttpServer.HtmlTemplating.UnitTests.pdb
 /Users/sererree/Projects/Semestrovka_DD_completed/Semestrovka_DD/MiniHttpServer.HtmlTemplating.UnitTests/obj/Debug/net10.0/MiniHttpServer.HtmlTemplating.UnitTests.genruntimeconfig.cache
 /Users/sererree/Projects/Semestrovka_DD_completed/Semestrovka_DD/MiniHttpServer.HtmlTemplating.UnitTests/obj/Debug/net10.0/ref/MiniHttpServer.HtmlTemplating.UnitTests.dll
+/Users/sererree/Projects/Semestrovka_DD_completed/Semestrovka_DD/MiniHttpServer.HtmlTemplating.UnitTests/obj/Debug/net10.0/MiniHttpServer.HtmlTemplating.UnitTests.sourcelink.json

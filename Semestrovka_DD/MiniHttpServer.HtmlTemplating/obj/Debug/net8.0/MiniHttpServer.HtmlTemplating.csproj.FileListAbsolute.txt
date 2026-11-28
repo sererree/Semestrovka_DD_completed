@@ -9,3 +9,4 @@
 /Users/sererree/Projects/Semestrovka_DD_completed/Semestrovka_DD/MiniHttpServer.HtmlTemplating/obj/Debug/net8.0/refint/MiniHttpServer.HtmlTemplating.dll
 /Users/sererree/Projects/Semestrovka_DD_completed/Semestrovka_DD/MiniHttpServer.HtmlTemplating/obj/Debug/net8.0/MiniHttpServer.HtmlTemplating.pdb
 /Users/sererree/Projects/Semestrovka_DD_completed/Semestrovka_DD/MiniHttpServer.HtmlTemplating/obj/Debug/net8.0/ref/MiniHttpServer.HtmlTemplating.dll
+/Users/sererree/Projects/Semestrovka_DD_completed/Semestrovka_DD/MiniHttpServer.HtmlTemplating/obj/Debug/net8.0/MiniHttpServer.HtmlTemplating.sourcelink.json

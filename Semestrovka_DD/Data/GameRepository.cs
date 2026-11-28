@@ -10,10 +10,23 @@ public sealed class GameRepository(Database database)
     public List<Hero> GetHeroes(string? search = null)
     {
         using var c = _database.OpenConnection();
-        using var cmd = new NpgsqlCommand("SELECT id,name,dog_class,ability_description,ability_cost_paws,base_swords,base_bows,base_fireballs,base_shields,starts_with_key,ignores_traps,image_url FROM heroes WHERE (@q IS NULL OR name ILIKE @like OR dog_class ILIKE @like) ORDER BY id", c);
-        cmd.Parameters.Add("q", NpgsqlTypes.NpgsqlDbType.Text).Value = (object?)search ?? DBNull.Value; cmd.Parameters.AddWithValue("like", "%" + (search ?? "") + "%");
-        using var r = cmd.ExecuteReader(); var rows = new List<Hero>();
+using var cmd = new NpgsqlCommand(
+    "SELECT id,name,dog_class,ability_description,ability_cost_paws,base_swords,base_bows,base_fireballs,base_shields,starts_with_key,ignores_traps,image_url FROM heroes ORDER BY id",
+    c
+);search = string.IsNullOrWhiteSpace(search) ? null : search.Trim();
+
+
+using var r = cmd.ExecuteReader(); var rows = new List<Hero>();
         while (r.Read()) rows.Add(new Hero(r.GetInt32(0),r.GetString(1),r.GetString(2),r.GetString(3),r.GetInt32(4),r.GetInt32(5),r.GetInt32(6),r.GetInt32(7),r.GetInt32(8),r.GetBoolean(9),r.GetBoolean(10),r.IsDBNull(11)?null:r.GetString(11)));
+        if (!string.IsNullOrWhiteSpace(search))
+{
+    search = search.Trim();
+
+    rows = rows.Where(h =>
+        h.Name.Contains(search, StringComparison.OrdinalIgnoreCase) ||
+        h.DogClass.Contains(search, StringComparison.OrdinalIgnoreCase)
+    ).ToList();
+}
         return rows;
     }
     public Hero? GetHero(int id) => GetHeroes().FirstOrDefault(x => x.Id == id);
