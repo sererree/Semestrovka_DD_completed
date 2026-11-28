@@ -1,0 +1,9 @@
+<Solution>
+  <Folder Name="/Semestrovka_DD/">
+    <Project Path="Semestrovka_DD/Semestrovka_DD.csproj" />
+    <Project Path="Semestrovka_DD/MiniHttpServer.Framework.UnitTests/MiniHttpServer.Framework.UnitTests.csproj" />
+    <Project Path="Semestrovka_DD/MiniHttpServer.Framework/MiniHttpServer.Framework.csproj" />
+    <Project Path="Semestrovka_DD/MiniHttpServer.HtmlTemplating/MiniHttpServer.HtmlTemplating.csproj" />
+    <Project Path="Semestrovka_DD/MiniHttpServer.HtmlTemplating.UnitTests/MiniHttpServer.HtmlTemplating.UnitTests.csproj" />
+  </Folder>
+</Solution>

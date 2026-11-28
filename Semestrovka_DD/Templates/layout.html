@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="ru">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>${Title} — Подземелья и пёсики</title>
+    <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<header class="site-header">
+    <div class="wrap">
+        <a class="logo" href="/">Подземелья <b>&amp;</b> пёсики</a>
+        <nav class="nav">
+            <a href="/">Главная</a>
+            <a href="/heroes">Пёсики</a>
+            <a href="/rooms">Комнаты</a>
+            <a href="/quests">Квесты</a>
+            <a href="/potions">Зелья</a>
+            <a href="/rules">Правила</a>
+            $if(IsAuthenticated)
+                <span>${Username}</span>
+                $if(IsAdmin)
+                    <a href="/admin">Админка</a>
+                $endif
+                <a href="/logout">Выйти</a>
+            $else
+                <a href="/login">Войти</a>
+                <a href="/register">Регистрация</a>
+            $endif
+        </nav>
+    </div>
+</header>
+<main class="wrap page">
+    <h1>${Title}</h1>
+    ${{Content}}
+</main>
+<footer><div class="wrap"><p>Настольная игра «Подземелья и пёсики».</p></div></footer>
+</body>
+</html>

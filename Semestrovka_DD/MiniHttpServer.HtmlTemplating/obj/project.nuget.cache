@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "oRWBstyvyfY=",
+  "success": true,
+  "projectFilePath": "/Users/sererree/Projects/Semestrovka_DD_completed/Semestrovka_DD/MiniHttpServer.HtmlTemplating/MiniHttpServer.HtmlTemplating.csproj",
+  "expectedPackageFiles": [
+    "/Users/sererree/.nuget/packages/microsoft.netcore.app.ref/8.0.32/microsoft.netcore.app.ref.8.0.32.nupkg.sha512",
+    "/Users/sererree/.nuget/packages/microsoft.aspnetcore.app.ref/8.0.32/microsoft.aspnetcore.app.ref.8.0.32.nupkg.sha512"
+  ],
+  "logs": []
+}

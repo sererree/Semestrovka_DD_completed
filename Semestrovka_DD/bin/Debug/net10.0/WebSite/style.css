@@ -1,0 +1,248 @@
+:root{
+  --cave:#1c0e0b; --lava:#e2461f; --gold:#f7c52b; --parch:#f2e2b8; --ink:#3b2314; --cream:#f8ecd0; --wood:#7a4a22;
+  --serif:"Roboto Slab","Rockwell",Georgia,serif;
+  --sans:"Montserrat","Trebuchet MS","Segoe UI",sans-serif;
+}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth;scroll-padding-top:5rem}
+body{font:1rem/1.65 var(--sans);color:var(--cream);background:var(--cave)}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+ul{padding:0;list-style:none}
+.wrap{width:min(68rem,100% - 2rem);margin-inline:auto}
+
+/* шапка */
+.site-header{position:sticky;top:0;z-index:10;background:var(--cave);border-bottom:3px solid var(--lava)}
+.site-header .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:.5rem 2rem;padding-block:.7rem}
+.logo{font:900 1.25rem var(--serif);text-decoration:none;color:#fff}
+.logo b{color:var(--gold)}
+.nav{display:flex;flex-wrap:wrap;gap:.25rem 1.4rem}
+.nav a{text-decoration:none;font-weight:600;padding:.2rem 0;border-bottom:2px solid transparent}
+.nav a:hover{border-color:var(--gold)}
+
+/* первый экран */
+.hero{padding:4.5rem 0 5.5rem;text-align:center;
+  background:radial-gradient(ellipse 80% 70% at 50% 0,#b02a10,transparent 70%),
+             radial-gradient(circle at 10% 100%,#6f1808,transparent 45%),var(--cave)}
+.hero h1{font:900 clamp(2.5rem,9vw,6rem)/.95 var(--serif);text-transform:uppercase;color:#fff;
+  text-shadow:0 5px 0 #5a1208,0 0 32px rgba(255,120,40,.55)}
+.hero h1 span{display:block;color:var(--gold)}
+.scroll{max-width:40rem;margin:2rem auto;padding:1.1rem 2rem;border:3px solid var(--wood);border-radius:.5rem;
+  background:var(--parch);color:var(--ink);font-style:italic;box-shadow:inset 0 0 30px rgba(122,74,34,.3),0 6px 0 #000}
+.badges{display:flex;flex-wrap:wrap;justify-content:center;gap:1.25rem;margin-bottom:2.2rem}
+.badge{display:grid;place-content:center;width:6.5rem;aspect-ratio:1;border-radius:50%;background:var(--gold);color:var(--ink);
+  border:4px solid #a8741a;font-size:.8rem;font-weight:700;line-height:1.2}
+.badge strong{font:900 1.8rem/1 var(--serif)}
+.btn{display:inline-block;padding:.8rem 1.8rem;border-radius:.4rem;background:var(--lava);color:#fff;font-weight:700;
+  text-decoration:none;box-shadow:0 4px 0 #7a1c08}
+.btn:hover{background:#f05a2e}
+.btn:active{transform:translateY(3px);box-shadow:0 1px 0 #7a1c08}
+
+/* разделы */
+section{padding:4rem 0}
+section:nth-of-type(even){background:#2a1511}
+h2{font:800 clamp(1.8rem,4vw,2.6rem)/1.15 var(--serif);margin-bottom:1.5rem;color:#fff}
+h3{font:800 1.2rem/1.3 var(--serif)}
+.cols{display:grid;gap:2rem;grid-template-columns:repeat(auto-fit,minmax(18rem,1fr));align-items:start}
+.cols p+p{margin-top:1rem}
+.parch{background:var(--parch);color:var(--ink);border:3px solid var(--wood);border-radius:.6rem;padding:1.3rem 1.5rem;
+  box-shadow:inset 0 0 40px rgba(122,74,34,.25),0 5px 0 #000}
+.parch h3+p{margin-top:.4rem}
+.actions{display:grid;gap:1rem}
+
+/* пёсики: цветная полоса как на планшетах */
+.dogs{display:grid;gap:1.4rem;grid-template-columns:repeat(auto-fit,minmax(17rem,1fr))}
+.dog{border-left:1.1rem solid var(--c)}
+.dog .class{font-style:italic;font-size:.9rem;color:var(--wood)}
+.dog p{margin-top:.6rem}
+
+/* комнаты и состав */
+.rooms{display:grid;gap:1.2rem 2.5rem;grid-template-columns:repeat(auto-fit,minmax(16rem,1fr))}
+.rooms div{border-top:2px dashed var(--wood);padding-top:.7rem}
+.rooms dt{font:800 1.1rem var(--serif);color:var(--gold)}
+.box{columns:2 15rem;column-gap:2.5rem}
+.box li{padding:.45rem 0;border-bottom:1px dashed var(--wood);break-inside:avoid}
+.box b{color:var(--gold)}
+
+footer{padding:2.5rem 0;border-top:3px solid var(--lava);font-size:.9rem}
+footer p+p{margin-top:.5rem;opacity:.8}
+
+@media (max-width:40rem){.hero{padding-block:3rem 4rem}.nav{gap:.25rem 1rem;font-size:.9rem}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn:active{transform:none}}
+
+/* Дополнительные стили страниц, форм и таблиц */
+.page { min-height: 65vh; padding-top: 42px; padding-bottom: 60px; }
+.page h1 { margin-bottom: 28px; }
+.compact { min-height: auto; padding: 54px; border-radius: 18px; }
+.compact h2 { font-size: clamp(28px,4vw,44px); }
+.grid-cards { display:grid; grid-template-columns:repeat(auto-fit,minmax(245px,1fr)); gap:18px; margin:24px 0; }
+.grid-cards .parch { margin:0; }
+.form { max-width:620px; display:grid; gap:18px; padding:26px; background:#fffaf0; border:1px solid #d8c39c; border-radius:14px; }
+.form label,.search-label { display:grid; gap:7px; font-weight:700; }
+.form input,.form textarea,.search-label input { width:100%; padding:12px 14px; border:1px solid #bba77e; border-radius:8px; font:inherit; background:white; }
+.form textarea { min-height:110px; resize:vertical; }
+.form-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(140px,1fr)); gap:12px; }
+.btn { display:inline-block; border:0; border-radius:8px; padding:12px 20px; background:#754322; color:#fff; font:inherit; font-weight:700; cursor:pointer; text-decoration:none; }
+.error { padding:12px 16px; color:#8b1e1e; background:#fff0ed; border-radius:8px; }
+.table-wrap { overflow-x:auto; }
+table { width:100%; border-collapse:collapse; background:#fffaf0; }
+th,td { padding:12px; border:1px solid #d8c39c; text-align:left; vertical-align:top; }
+th { background:#ead9b6; }
+.inline { display:inline; }
+.link-button { border:0; background:none; color:#8b3024; text-decoration:underline; cursor:pointer; font:inherit; padding:0; }
+.search-label { max-width:420px; margin:20px 0; }
+@media(max-width:700px){ .compact{padding:28px 20px}.site-header .wrap{gap:12px;align-items:flex-start;flex-direction:column}.nav{flex-wrap:wrap} }
+
+/* Заголовки */
+.room-card h1,
+.room-card h2,
+.room-card h3,
+.room-map-card h1,
+.room-map-card h2,
+.room-map-card h3 {
+    color: #111111;
+    margin-bottom: 12px;
+}
+
+/* Обычный текст */
+.room-card p,
+.room-map-card p,
+.room-description p {
+    color: #333333;
+    line-height: 1.7;
+}
+
+/* Подписи и дополнительная информация */
+.room-card small,
+.room-map-card small {
+    color: #555555;
+}
+
+/* Единый стиль карточек на всех страницах */
+.card,
+.character-card,
+.quest-card,
+.potion-card,
+.rule-card,
+.room-card {
+    background-color: #ffffff;
+    color: #222222;
+}
+
+/* Заголовки карточек */
+.card h1,
+.card h2,
+.card h3,
+.character-card h2,
+.quest-card h2,
+.potion-card h2,
+.rule-card h2 {
+    color: #111111;
+}
+
+/* Текст внутри карточек */
+.card p,
+.card span,
+.character-card p,
+.quest-card p,
+.potion-card p,
+.rule-card p {
+    color: #333333;
+}
+.card,
+.character-card,
+.quest-card,
+.potion-card,
+.rule-card,
+.room-card {
+    border: 1px solid #e5e5e5;
+    border-radius: 12px;
+    padding: 20px;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.08);
+    line-height: 1.6;
+}
+
+/* Тёмный текст во всех карточках */
+.parch,
+.parch p,
+.parch h1,
+.parch h2,
+.parch h3,
+.parch span,
+.parch li,
+.parch dt,
+.parch dd {
+    color: #24150e !important;
+}
+
+/* Карточки на дополнительных страницах */
+.grid-cards > *,
+.grid-cards .parch {
+    color: #24150e !important;
+}
+
+.grid-cards h1,
+.grid-cards h2,
+.grid-cards h3,
+.grid-cards p,
+.grid-cards span,
+.grid-cards small {
+    color: #24150e !important;
+}
+
+/* Читаемый текст в таблице карт комнат */
+.table-wrap table {
+    color: #24150e;
+    background: #fffaf0;
+}
+
+.table-wrap th,
+.table-wrap td {
+    color: #24150e;
+}
+
+.table-wrap th {
+    background: #ead9b6;
+}
+
+.table-wrap td {
+    background: #fffaf0;
+}
+
+/* Более аккуратные заголовки карточек */
+.grid-cards .parch h2 {
+    font-size: 1.6rem;
+    font-weight: 700;
+    line-height: 1.2;
+    margin-bottom: 14px;
+}
+
+/* Немного уменьшаем текст внутри карточек */
+.grid-cards .parch p {
+    font-size: 0.95rem;
+    line-height: 1.5;
+}
+
+/* Отступ после кнопки добавления персонажа в админке */
+.page > p:has(a[href='/admin/hero']) {
+    margin-bottom: 14px;
+}
+
+/* Тёмный текст в форме добавления и редактирования персонажа */
+.form {
+    color: #24150e;
+}
+
+.form label {
+    color: #24150e;
+}
+
+.form input,
+.form textarea {
+    color: #24150e;
+}
+
+.form input::placeholder,
+.form textarea::placeholder {
+    color: #777;
+}

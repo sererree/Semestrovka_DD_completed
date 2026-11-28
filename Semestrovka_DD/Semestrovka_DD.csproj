@@ -1,0 +1,36 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net10.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Remove="MiniHttpServer.Framework/**" />
+    <Compile Remove="MiniHttpServer.Framework.UnitTests/**" />
+    <Compile Remove="MiniHttpServer.HtmlTemplating/**" />
+    <Compile Remove="MiniHttpServer.HtmlTemplating.UnitTests/**" />
+    <Compile Remove="**/obj/**" />
+    <Compile Remove="**/bin/**" />
+  </ItemGroup>
+  <ItemGroup>
+    <PackageReference Include="Npgsql" Version="9.0.4" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="MiniHttpServer.Framework\MiniHttpServer.Framework.csproj" />
+    <ProjectReference Include="MiniHttpServer.HtmlTemplating\MiniHttpServer.HtmlTemplating.csproj" />
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="../settings.json" Link="settings.json">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="WebSite/**/*">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Controllers\SiteController.cs" />
+    <Content Include="Templates/**/*">
+    <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+</Content>
+  </ItemGroup>
+</Project>

@@ -1,0 +1,15 @@
+/Users/sererree/Projects/Semestrovka_DD_completed/Semestrovka_DD/MiniHttpServer.Framework/bin/Debug/net10.0/MiniHttpServer.Framework.deps.json
+/Users/sererree/Projects/Semestrovka_DD_completed/Semestrovka_DD/MiniHttpServer.Framework/bin/Debug/net10.0/MiniHttpServer.Framework.dll
+/Users/sererree/Projects/Semestrovka_DD_completed/Semestrovka_DD/MiniHttpServer.Framework/bin/Debug/net10.0/MiniHttpServer.Framework.pdb
+/Users/sererree/Projects/Semestrovka_DD_completed/Semestrovka_DD/MiniHttpServer.Framework/bin/Debug/net10.0/MiniHttpServer.HtmlTemplating.dll
+/Users/sererree/Projects/Semestrovka_DD_completed/Semestrovka_DD/MiniHttpServer.Framework/bin/Debug/net10.0/MiniHttpServer.HtmlTemplating.pdb
+/Users/sererree/Projects/Semestrovka_DD_completed/Semestrovka_DD/MiniHttpServer.Framework/obj/Debug/net10.0/MiniHttpServer.Framework.csproj.AssemblyReference.cache
+/Users/sererree/Projects/Semestrovka_DD_completed/Semestrovka_DD/MiniHttpServer.Framework/obj/Debug/net10.0/MiniHttpServer.Framework.GeneratedMSBuildEditorConfig.editorconfig
+/Users/sererree/Projects/Semestrovka_DD_completed/Semestrovka_DD/MiniHttpServer.Framework/obj/Debug/net10.0/MiniHttpServer.Framework.AssemblyInfoInputs.cache
+/Users/sererree/Projects/Semestrovka_DD_completed/Semestrovka_DD/MiniHttpServer.Framework/obj/Debug/net10.0/MiniHttpServer.Framework.AssemblyInfo.cs
+/Users/sererree/Projects/Semestrovka_DD_completed/Semestrovka_DD/MiniHttpServer.Framework/obj/Debug/net10.0/MiniHttpServer.Framework.csproj.CoreCompileInputs.cache
+/Users/sererree/Projects/Semestrovka_DD_completed/Semestrovka_DD/MiniHttpServer.Framework/obj/Debug/net10.0/MiniHttp.D7E1F248.Up2Date
+/Users/sererree/Projects/Semestrovka_DD_completed/Semestrovka_DD/MiniHttpServer.Framework/obj/Debug/net10.0/MiniHttpServer.Framework.dll
+/Users/sererree/Projects/Semestrovka_DD_completed/Semestrovka_DD/MiniHttpServer.Framework/obj/Debug/net10.0/refint/MiniHttpServer.Framework.dll
+/Users/sererree/Projects/Semestrovka_DD_completed/Semestrovka_DD/MiniHttpServer.Framework/obj/Debug/net10.0/MiniHttpServer.Framework.pdb
+/Users/sererree/Projects/Semestrovka_DD_completed/Semestrovka_DD/MiniHttpServer.Framework/obj/Debug/net10.0/ref/MiniHttpServer.Framework.dll

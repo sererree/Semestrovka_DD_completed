@@ -1,0 +1,9 @@
+$foreach(var hero in Heroes)
+<article class="parch">
+    <h2>${hero.Name}</h2>
+    <p class="class">${hero.DogClass}</p>
+    <p>${hero.AbilityDescription}</p>
+    <p><b>Стоимость способности:</b> ${hero.AbilityCostPaws} лапок</p>
+    <p><b>Атака:</b> мечи ${hero.BaseSwords}, луки ${hero.BaseBows}, огонь ${hero.BaseFireballs}; <b>защита:</b> ${hero.BaseShields}</p>
+</article>
+$endfor
