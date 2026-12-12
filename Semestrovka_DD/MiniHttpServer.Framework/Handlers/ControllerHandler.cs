@@ -32,7 +32,6 @@ namespace MyHttpServer.Framework.Handlers
 
             var assembly = Assembly.GetEntryAssembly() ?? Assembly.GetExecutingAssembly();
 
-            // Важно: ищем как public, так и internal контроллеры
             var controllerTypes = assembly.GetTypes()
                 .Where(t => t.GetCustomAttribute<HttpControllerAttribute>() != null);
 

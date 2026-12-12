@@ -13,7 +13,8 @@ public sealed class GameRepository(Database database)
 using var cmd = new NpgsqlCommand(
     "SELECT id,name,dog_class,ability_description,ability_cost_paws,base_swords,base_bows,base_fireballs,base_shields,starts_with_key,ignores_traps,image_url FROM heroes ORDER BY id",
     c
-);search = string.IsNullOrWhiteSpace(search) ? null : search.Trim();
+);
+search = string.IsNullOrWhiteSpace(search) ? null : search.Trim();
 
 
 using var r = cmd.ExecuteReader(); var rows = new List<Hero>();

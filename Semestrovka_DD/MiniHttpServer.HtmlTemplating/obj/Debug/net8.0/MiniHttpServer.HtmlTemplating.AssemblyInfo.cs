@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("MiniHttpServer.HtmlTemplating")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+37c3b470761a2858656bd37a6ec3c785bcaeb7b3")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+a69cfa2d653d6dd2e6e9be1d88ea78c5923e064b")]
 [assembly: System.Reflection.AssemblyProductAttribute("MiniHttpServer.HtmlTemplating")]
 [assembly: System.Reflection.AssemblyTitleAttribute("MiniHttpServer.HtmlTemplating")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
